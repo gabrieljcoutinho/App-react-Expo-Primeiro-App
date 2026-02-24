@@ -5,7 +5,7 @@ export default function Index() {
     <View
       style={{backgroundColor: "#1b1b1b"}}
     >
-      <Text style={{color: "#fff"}}>My first app</Text>
+      <Text style={{color: "#fff", fontSize: 24}}>My first app</Text>
     </View>
   );
 }

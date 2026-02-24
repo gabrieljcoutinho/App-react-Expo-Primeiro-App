@@ -9,7 +9,7 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text>Oiqweqwe</Text>
+      <Text>My first app</Text>
     </View>
   );
 }
